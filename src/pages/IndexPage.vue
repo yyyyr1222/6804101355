@@ -84,4 +84,8 @@ const onReset = () => {
   age.value = null
   accept.value = false
 }
+<<<<<<< HEAD
 </script>// 6804101355 update branch1
+=======
+</script>// 6804101355 update branch2
+>>>>>>> branch2_355
